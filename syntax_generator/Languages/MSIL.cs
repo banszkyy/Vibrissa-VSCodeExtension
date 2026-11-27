@@ -5,7 +5,7 @@ using System.Linq;
 using System.Reflection;
 using System.Reflection.Emit;
 
-namespace LanguageCore.SyntaxGenerator;
+namespace Vibrissa.SyntaxGenerator;
 
 static class MSIL
 {

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace LanguageCore.SyntaxGenerator;
+namespace Vibrissa.SyntaxGenerator;
 
 static class TestResultSource
 {

@@ -6,7 +6,7 @@ using System.Globalization;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 
-namespace LanguageCore.SyntaxGenerator;
+namespace Vibrissa.SyntaxGenerator;
 
 class SyntaxFile
 {

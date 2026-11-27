@@ -1,6 +1,6 @@
 using System;
 
-namespace LanguageCore.SyntaxGenerator;
+namespace Vibrissa.SyntaxGenerator;
 
 readonly struct Name : IEquatable<Name>
 {

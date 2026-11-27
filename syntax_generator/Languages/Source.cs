@@ -1,7 +1,9 @@
 using System.Collections.Generic;
 using System.Linq;
+using Vibrissa.Compiler;
+using Vibrissa.Parsing.AST;
 
-namespace LanguageCore.SyntaxGenerator;
+namespace Vibrissa.SyntaxGenerator;
 
 static class Source
 {

@@ -16,7 +16,7 @@ static class Source
         string typeExcludedKeywords = string.Join('|', LanguageConstants.KeywordList.Except(TypeKeywords.List));
         string anyIdentifier = @$"[a-zA-Z_@]+[a-zA-Z0-9_@]*";
         string identifier = @$"(?!(?:{keywords})\b){anyIdentifier}";
-        string typeRegex = @$"(?!(?:{typeExcludedKeywords})\b)([a-zA-Z_@]+[a-zA-Z0-9_@\*\[\]]*)|([a-zA-Z_@]+[a-zA-Z0-9_@\*\[\]]*\<[\w,\s]*\>)";
+        string typeRegex = @$"(?!(?:{typeExcludedKeywords})\b)([a-zA-Z_@]+[a-zA-Z0-9_@\*&\[\]]*)|([a-zA-Z_@]+[a-zA-Z0-9_@\*&\[\]]*\<[\w,\s]*\>)";
 
         repository["scope"] = new Pattern()
         {

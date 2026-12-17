@@ -137,7 +137,8 @@ static class Source
                 StatementKeywords.Else,
                 StatementKeywords.While,
                 StatementKeywords.For,
-                StatementKeywords.Break)})\b",
+                StatementKeywords.Break,
+                StatementKeywords.Continue)})\b",
             Captures = new()
             {
                 { 1, new(Name.KeywordControl) },
